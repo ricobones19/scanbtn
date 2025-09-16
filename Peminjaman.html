@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Peminjaman Barang</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: black;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ff6600; /* Oranye Basarnas */
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 700px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #ff6600;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+      color: #333;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #ff6600;
+      outline: none;
+    }
+    button {
+      background-color: #ff6600;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #e65c00;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 12px;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    FORM PEMINJAMAN BARANG - BASARNAS
+  </header>
+
+  <div class="container">
+    <h2>Data Peminjam</h2>
+    <form action="#" method="post">
+      <label for="nama">Nama Peminjam</label>
+      <input type="text" id="nama" name="nama" required>
+
+      <label for="nip">NIP</label>
+      <input type="text" id="nip" name="nip" required>
+
+      <label for="unit">Lokasi</label>
+      <input type="text" id="unit" name="unit" required>
+
+      <label for="barang">Nama Barang</label>
+      <input type="text" id="barang" name="barang" required>
+
+      <label for="jumlah">Jumlah Barang</label>
+      <input type="number" id="jumlah" name="jumlah" min="1" required>
+
+      <label for="tgl_pinjam">Tanggal Pinjam</label>
+      <input type="date" id="tgl_pinjam" name="tgl_pinjam" required>
+
+      <label for="tgl_kembali">Tanggal Kembali</label>
+      <input type="date" id="tgl_kembali" name="tgl_kembali" required>
+
+      <select id="Keperluan" name="Keperluan" required>
+        <option value="">-- Keperluan --</option>
+        <option value="baik">Latihan</option>
+        <option value="rusak_ringan">Operasi</option>
+        <option value="rusak_berat">Pengecekan</option>
+      </select>
+
+      <button type="submit">Ajukan Peminjaman</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Kansar Banten
+  </footer>
+
+</body>
+</html>
